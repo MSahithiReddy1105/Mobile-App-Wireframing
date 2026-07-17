@@ -137,7 +137,7 @@ Mobile-App-Wireframing/
 
 ## 👨‍💻 Author
 
-**Kondru Hemanth Sai**
+**M.Sahithi Reddy**
 
 
 
